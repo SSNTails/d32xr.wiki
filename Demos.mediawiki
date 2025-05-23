@@ -4,6 +4,7 @@ SRB32X runs and records demos at 15 frames per second. Demo data is stored in lu
 
 = Input Demo =
 
+== Format ==
 The demo header is in the following format:
 
  long: "IDMO"
