@@ -4,20 +4,20 @@ SRB32X runs and records demos at 15 frames per second. Demo data is stored in lu
 
 The demo header is in the following format:
 
-`long: "IDMO"`
-`byte: unused`
-`byte: map`
+`long: "IDMO"
+byte: unused
+byte: map`
 
 Following the header, a series of entries are stored in the lump that indicate which buttons are pressed, and for how long. The format looks like this:
 
-`entry 1 {`
-  `byte: count 1 (0 = one frame, 1 = two frames, etc.)`
-  `byte: buttons (bits: SACBRLDU)`
-  `byte: count 2 (added to count 1; only present if count 1 is 255)`
-  `byte: count 3 (added to count 1; only present if count 2 is 255)`
-  `...`
-  `byte: count n`
-`}`
+`entry 1 {
+  byte: count 1 (0 = one frame, 1 = two frames, etc.)
+  byte: buttons (bits: SACBRLDU)
+  byte: count 2 (added to count 1; only present if count 1 is 255)
+  byte: count 3 (added to count 1; only present if count 2 is 255)
+  ...
+  byte: count n
+}`
 
 Each entry has a minimum of one count byte, and one button mask byte. If the count value is maxed out at 255, a second count value will be stored after the button mask. Each time a count is maxed out, another count byte will appear, until a value less than 255 is recorded.
 
