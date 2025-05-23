@@ -5,9 +5,7 @@ SRB32X runs and records demos at 15 frames per second. Demo data is stored in lu
 The demo header is in the following format:
 
 `long: "IDMO"
-
 byte: unused
-
 byte: map`
 
 Following the header, a series of entries are stored in the lump that indicate which buttons are pressed, and for how long. The format looks like this:
