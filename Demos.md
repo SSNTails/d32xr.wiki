@@ -1,5 +1,7 @@
 SRB32X runs and records demos at 15 frames per second. Demo data is stored in lumps that begin with "DEMO", followed by a single-digit number. DEMO1 is always the first demo to run. The game will cycle through these in ascending until a demo is not found, in which case it will start back at DEMO1 again.
 
+***
+
 The demo header is in the following format:
 
 long: "IDMO"
@@ -21,8 +23,8 @@ Each entry has a minimum of one count byte, and one button mask byte. If the cou
 
 Entries will continue to appear until the START button is recorded in a button mask, in which case the demo is terminated.
 
-
 ***
+
 To setup the game to record a new demo, the "REC_INPUT_THREE_BUTTON_DEMO" flag must first be enabled in the Makefile. Do a "make clean", and then a full build of the ROM.
 
 Now load the game, and immediately you will be taken to the starting map you wish to record. The recording will end either when you press START, or after 30 seconds of play.
