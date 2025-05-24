@@ -1,0 +1,18 @@
+{| class="wikitable" style="margin:auto"
+|-
+! !! Copper effects !! Water distortion !! PWM audio !! H32 skies
+|-
+| AGES 0.30a || - || - || - || -
+|-
+| Ares v143 || Yes* || Yes* || Yes || Yes
+|-
+| Gens/GS r7 || Yes || Yes* || No || No
+|-
+| Jgenesis 0.10.0 || Yes || Yes || Yes || Yes
+|-
+| Kega Fusion 3.64 || No || Yes* || Yes || Yes*
+|-
+| PicoDrive 2.04 || Yes || Yes || Yes || Yes
+|-
+| retroDrive 5 || - || - || - || -
+|}
