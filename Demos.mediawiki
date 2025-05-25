@@ -1,4 +1,4 @@
-SRB32X runs and records demos at 15 frames per second. Demo data is stored in lumps that begin with "DEMO", followed by a single-digit number. DEMO1 is always the first demo to run. The game will cycle through these in ascending until a demo is not found, in which case it will start back at DEMO1 again.
+Demo data is stored in lumps that begin with "DEMO", followed by a single-digit number. DEMO1 is always the first demo to run. The game will cycle through these in ascending until a demo is not found, in which case it will start back at DEMO1 again.
 
 ----
 
@@ -10,19 +10,20 @@ The demo header is in the following format:
  long: "IDMO"
  byte: unused
  byte: map
+ short: length (measured in frames)
 
 Following the header, a series of entries are stored in the lump that indicate which buttons are pressed, and for how long. The format looks like this:
 
  entry 1 {
-   byte: count 1 (0 = one frame, 1 = two frames, etc.)
    byte: buttons (bits: SACBRLDU)
+   byte: count 1
    byte: count 2 (added to count 1; only present if count 1 is 255)
    byte: count 3 (added to count 1; only present if count 2 is 255)
    ...
    byte: count n
  }
 
-Each entry has a minimum of one count byte, and one button mask byte. If the count value is maxed out at 255, a second count value will be stored after the button mask. Each time a count is maxed out, another count byte will appear, until a value less than 255 is recorded.
+Each entry has a minimum of one button mask byte, and one count byte. If the count value is maxed out at 255, a second count value will be stored after the first to account for additional frames. Each time a count is maxed out, another count byte will appear, until a value less than 255 is recorded.
 
 Entries will continue to appear until the START button is recorded in a button mask, in which case the demo is terminated.
 
