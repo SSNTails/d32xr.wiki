@@ -1,1 +1,16 @@
-'''TODO'''
+==Metadata (MD) format==
+
+ byte: Background color (32X color palette index)
+ byte: Unused
+ byte: VDP register #12 (screen resolution; shadow/highlight)
+ byte: VDP register #16 (scroll plane dimensions)
+ short: Scroll B vertical offset (top subplane)
+ short: Scroll B vertical offset (bottom subplane)
+ short: Scroll A vertical offset (top subplane)
+ short: Scroll A vertical offset (bottom subplane)
+ short: Scroll B top/bottom subplane breakpoint
+ short: Scroll A top/bottom subplane breakpoint
+ byte: Scroll B rate (top subplane)
+ byte: Scroll B rate (bottom subplane)
+ byte: Scroll A rate (top subplane)
+ byte: Scroll A rate (bottom subplane)
