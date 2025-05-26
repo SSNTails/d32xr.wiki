@@ -1,3 +1,12 @@
+==Lump types==
+ SKY# - 32X bitmap layer
+ SKY#A - Genesis scroll A layer
+ SKY#B - Genesis scroll B layer
+ SKY#GRA - 32X copper gradient layer
+ SKY#MD - Metadata
+ SKY#PAL - Genesis palette
+ SKY#TIL - Genesis tiles
+
 ==Metadata (MD) format==
 
  byte: Background color (32X color palette index)
