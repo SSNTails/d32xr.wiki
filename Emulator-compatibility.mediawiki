@@ -16,3 +16,18 @@
 |-
 | retroDrive 5 || - || - || - || -
 |}
+
+Copper effects:
+* These don't work in Kega Fusion. A solid "neutral" color is used instead.
+* Ares has slightly volatile interrupt timing, resulting in copper lines that move up and down.
+
+Water effects:
+* The screen shift register doesn't work during interrupts in Kega Fusion and Gens. This results in shifts that are less defined.
+* Like copper, Ares interrupt timing also affects water distortion lines. Though it may be less noticeable than copper.
+
+PWM:
+* Gens doesn't support DMA-driven PWM, which is the only form of PWM streaming used in the game. Code written by Chilly Willy exists for Gens/GS that adds this support, but it was never incorporated into a release.
+
+H32 skies:
+* Kega Fusion has a bug where H32 in a 32X game results in Genesis background color artifacts showing through the sky. To help mask this flaw, a background color that closely matches the copper neutral color is chosen.
+* Gens doesn't properly support H32 in 32X games. This results in the 32X layer getting truncated to 256 pixels in width. The game accommodates this bug by using H40 for all skies. But the result of H40 is a less-accurate horizontal scroll rate.
