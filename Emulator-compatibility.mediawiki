@@ -17,6 +17,10 @@
 | retroDrive 5 || - || - || - || -
 |}
 
+Overall compatibility:
+* The game will not work in AGES or retroDrive.
+* Older versions of supported emulators are likely to present compatibility issues.
+
 Copper effects:
 * These don't work in Kega Fusion. A solid "neutral" color is used instead.
 * Ares has slightly volatile interrupt timing, resulting in copper lines that move up and down.
