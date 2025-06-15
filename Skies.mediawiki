@@ -2,7 +2,7 @@
  SKY# - 32X bitmap layer
  SKY#A - Genesis scroll A layer
  SKY#B - Genesis scroll B layer
- SKY#GRA - 32X copper gradient layer
+ SKY#C# - 32X copper gradient layer
  SKY#MD - Metadata
  SKY#PAL - Genesis palette
  SKY#TIL - Genesis tiles
